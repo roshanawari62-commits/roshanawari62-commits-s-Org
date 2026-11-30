@@ -1,0 +1,6 @@
+{
+  "name": "सर्वज्ञ हॉटेल — Digital Menu & Table Ordering",
+  "description": "Complete digital vegetarian restaurant menu, QR table ordering, online UPI payments, real-time admin dashboard, and kitchen display system for सर्वज्ञ हॉटेल.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
